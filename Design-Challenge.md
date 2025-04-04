@@ -41,16 +41,28 @@ Vertaal het reeds bestaande grafische design naar een web applicatie of mobiele 
 
 ## Studentenwerk
 
+**Sprint 9: The Web is for Everyone**  
+
+|  |  |  | 
+| :--------------- | :--------------- | :--------------- |
+| Ole | [repository](https://github.com/OFRqq/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-9753.onrender.com/) 
+| Fatima A | [repository](https://github.com/FatimaZelay/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-1ob9.onrender.com/) 
+| Iris | [repository](https://github.com/irisvw/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-y9jw.onrender.com/) 
+| Süleyman | [repository](https://github.com/SuleymanHG/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-vlrt.onrender.com/) 
+| Sidney | [repository](https://github.com/Sidopjescherm/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-ici4.onrender.com/) 
+| Rick | [repository](https://github.com/RickFDND/the-web-is-for-everyone-interactive-functionality) | [live site](https://the-web-is-for-everyone-interactive-xyib.onrender.com/) 
+
+
 **Sprint 8: Server-Side Rendering**  
 
 |  |  |  | 
 | :--------------- | :--------------- | :--------------- |
-| Ole | [repository](...) | [live site](...) 
-| Fatima A | [repository](...) | [live site](...) 
-| Iris | [repository](...) | [live site](...) 
-| Süleyman | [repository](...) | [live site](...) 
-| Sidney | [repository](...) | [live site](...) 
-| Rick | [repository](...) | [live site](...) 
+| Ole | ~~[repository](...)~~ | ~~[live site](...)~~
+| Fatima A | ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Iris | ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Süleyman | ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Sidney | ~~[repository](...)~~ | ~~[live site](...)~~ 
+| Rick | ~~[repository](...)~~ | ~~[live site](...)~~ 
 
 
 **Sprint 5: Fix The Flow** 
